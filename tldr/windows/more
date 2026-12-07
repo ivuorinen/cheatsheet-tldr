@@ -26,7 +26,7 @@ source: https://github.com/tldr-pages/tldr.git
 
 - Display the output starting at line 5:
 
-`more {{path	oile}} +{{5}}`
+`more {{path	oile}} +5`
 
 - Enable extended interactive mode (see help for usage):
 
