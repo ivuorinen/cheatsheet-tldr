@@ -6,7 +6,7 @@ source: https://github.com/tldr-pages/tldr.git
 # pio platform
 
 > Manage PlatformIO development platforms.
-> More information: <https://docs.platformio.org/en/latest/core/userguide/platforms/>.
+> More information: <https://docs.platformio.org/en/latest/platforms/index.html>.
 
 - List all installed development platforms:
 
