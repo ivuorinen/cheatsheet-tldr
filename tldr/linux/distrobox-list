@@ -3,7 +3,7 @@ syntax: markdown
 tags: [tldr, linux]
 source: https://github.com/tldr-pages/tldr.git
 ---
-# distrobox-list
+# distrobox list
 
 > List all Distrobox containers.
 > Distrobox containers are listed separately from the rest of normal Podman or Docker containers.
@@ -12,8 +12,8 @@ source: https://github.com/tldr-pages/tldr.git
 
 - List all Distrobox containers:
 
-`distrobox-list`
+`distrobox list`
 
 - List all Distrobox containers with verbose information:
 
-`distrobox-list {{[-v|--verbose]}}`
+`distrobox list {{[-v|--verbose]}}`

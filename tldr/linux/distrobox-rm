@@ -3,7 +3,7 @@ syntax: markdown
 tags: [tldr, linux]
 source: https://github.com/tldr-pages/tldr.git
 ---
-# distrobox-rm
+# distrobox rm
 
 > Remove a Distrobox container.
 > See also: `distrobox`.
@@ -11,8 +11,8 @@ source: https://github.com/tldr-pages/tldr.git
 
 - Remove a Distrobox container (Tip: Stop the container before removing it):
 
-`distrobox-rm {{container_name}}`
+`distrobox rm {{container_name}}`
 
 - Remove a Distrobox container forcefully:
 
-`distrobox-rm {{container_name}} {{[-f|--force]}}`
+`distrobox rm {{container_name}} {{[-f|--force]}}`

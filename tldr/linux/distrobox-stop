@@ -3,7 +3,7 @@ syntax: markdown
 tags: [tldr, linux]
 source: https://github.com/tldr-pages/tldr.git
 ---
-# distrobox-stop
+# distrobox stop
 
 > Stop a Distrobox container.
 > See also: `distrobox`.
@@ -11,8 +11,8 @@ source: https://github.com/tldr-pages/tldr.git
 
 - Stop a Distrobox container:
 
-`distrobox-stop {{container_name}}`
+`distrobox stop {{container_name}}`
 
 - Stop a Distrobox container non-interactively (without confirmation):
 
-`distrobox-stop {{container_name}} {{[-Y|--yes]}}`
+`distrobox stop {{container_name}} {{[-Y|--yes]}}`
